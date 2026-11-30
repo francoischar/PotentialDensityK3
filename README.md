@@ -40,7 +40,7 @@ of the holomorphic two-form in a basis of residues.
 At s = 0, the vectors v₀, …, v₂₀ have rank 20, and det(v₀, …, v₁₉, v₂₁) = 19 mod 29.
 
 **Part 3: control families.**
-The same procedure, applied to two families with isomorphic fibres, returns the expected derivatives.
+The same procedure, applied to two families with isomorphic fibres, returns the expected derivatives. This simply tests the implementation.
 
 ## Citation
 
