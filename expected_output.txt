@@ -1,0 +1,19 @@
+Part 1: the point o
+  #E_9(F_29) = 32   order of b = 8
+  conditions (A.2) at the affine points of C off T, +-b: failures = 0
+  rank of (S_8)^3 -> S_13: 105 of 105
+  F|_C = x ((q_0 - xi q_2) h / 2 nu)^2 at the affine points of C off T, +-b: failures = 0
+  basis (A.4) at u0: [1, 16, 8, 6, 16, 4]  d/dx: [0, 1, 25, 22, 6, 19]
+  h(u0) = 0  dh/dx(u0) = 11   t = (6, 16)  2t = (4, 3)
+  pencil cubic (lambda^3, ..., lambda'^3): (9, 27, 24, 20)  discriminant: 12
+Part 2: the period computation
+  Jacobian of the 25 equations at o, a fixed: rank 25
+  Jacobian ring: dimensions 1, 19, 1, 0 in degrees 0, 6, 12, 18
+  basis in degree 6: [(6, 0, 0), (5, 1, 0), (5, 0, 1), (4, 2, 0), (4, 1, 1), (4, 0, 2), (3, 3, 0), (3, 2, 1), (3, 1, 2), (3, 0, 3), (2, 4, 0), (2, 3, 1), (2, 2, 2), (2, 1, 3), (2, 0, 4), (1, 5, 0), (1, 4, 1), (1, 3, 2), (0, 6, 0)]   in degree 12: [(12, 0, 0)]
+  ranks of v_0..v_j at s = 0, j = 0..21: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 20, 21]
+  rank of v_0..v_20: 20   rank of v_0..v_19, v_21: 21
+  det(v_0, ..., v_19, v_21) mod 29: 19
+  same values at s = 0 with precision s^26: True
+Part 3: control families
+  F_o(X + sY + s^2 Z, Y + 3sZ, Z): v_j = 0 for 1 <= j <= 21: True
+  F_o((1+s)X, Y, Z): v_j = (-1)^j v_0 for 1 <= j <= 21: True

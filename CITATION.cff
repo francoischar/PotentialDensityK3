@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "check_k3_data.py: computations for Potential density of rational points on K3 surfaces of Picard number one"
+type: software
+authors:
+  - family-names: Charles
+    given-names: François
+version: "1.0"
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/francoischar/PotentialDensityK3"
+preferred-citation:
+  type: article
+  title: "Potential density of rational points on K3 surfaces of Picard number one"
+  authors:
+    - family-names: Charles
+      given-names: François
+  year: 2026
